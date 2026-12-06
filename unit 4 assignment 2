@@ -1,0 +1,19 @@
+
+#include <stdio.h>
+
+union Data
+{
+    int i;
+    char ch;
+};
+
+int main()
+{
+    union Data d;
+
+    printf("Size of integer: %zu bytes\n", sizeof(d.i));
+    printf("Size of character: %zu byte\n", sizeof(d.ch));
+    printf("Size of union: %zu bytes\n", sizeof(d));
+
+    return 0;
+}
